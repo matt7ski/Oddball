@@ -1,0 +1,47 @@
+What were the total number of interactions handled by each contact center in Q1 2025?
+
+=== 1. Total Interactions by Contact Center (Q1 2025) ===
+contact_center_name  total_interactions
+       Boston MA NE                  13
+      Atlanta GA SE                   8
+      Richmond VA E                   7 
+
+
+
+2. Which month (Jan, Feb, or Mar) had the highest total interaction volume? Feb 2025
+
+=== 2. Monthly Interaction Volume ===
+  month  total_interactions
+2025-02                  11
+2025-03                  10
+2025-01                   7 
+
+
+
+3a. Which contact center had the longest average phone call duration (total_call_duration)? Boston MA NE
+
+=== 3. Average Phone Call Duration by Contact Center ===
+contact_center_name  total_calls  total_call_duration  avg_call_duration_minutes
+       Boston MA NE           11                140.0                      12.73
+      Richmond VA E            5                 62.0                      12.40
+      Atlanta GA SE            5                 54.0                      10.80 
+
+
+3b. Why might this be the case based on the interactions data?
+
+Boston seems to be the only contact center where there is a difference between "agent_resolution_timestamp" and "interaction_end
+".  "call_duration_minutes" appears to be calculated as the time between "interaction_start" and "interaction_end".  It's possible that the additional time after "agent_resolution_timestamp" is due to a satisfaction survey being taken by the caller.
+
+
+3c. What approach would you recommend to measure agent work time more accurately?
+
+If my answer to 3b. is correct, I would change "call_duration_minutes" to be calculated as the time between "interaction_start" and "agent_resolution_timestamp".
+
+
+
+
+=== Diagnostic Breakdown by Contact Center ID ===
+contact_center_id  avg_reported_duration  avg_active_handle  avg_post_resolution  avg_satisfaction
+            CC001                  12.73               10.0                 2.73              4.33
+            CC002                  10.80               10.8                 0.00               NaN
+            CC003                  12.40               12.4                 0.00               NaN
