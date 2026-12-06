@@ -1,0 +1,576 @@
+product_id,name,category,total_units_sold,total_revenue_generated
+P128,Cole Inc Item,Books,12,4819.44
+P675,Gonzalez Inc Item,Electronics,10,3226.8
+P198,Wright-Morgan Tool,Clothing,0,0.0
+P144,Watson-Lamb Accessory,Electronics,6,1778.34
+P346,Owen Inc Item,Electronics,3,700.92
+P281,Wallace-Mendez Device,Electronics,7,3234.07
+P902,"Davis, Lewis and Perez Tool",Clothing,0,0.0
+P562,Rogers Group Tool,Toys,0,0.0
+P841,"Myers, Bradley and Valentine Tool",Electronics,0,0.0
+P186,"Taylor, Rivera and Sherman Tool",Home,0,0.0
+P309,Kramer-Edwards Item,Home,2,102.08
+P148,Collins-Holmes Item,Clothing,5,978.65
+P752,"Sanford, Escobar and Oneill Accessory",Clothing,8,193.52
+P750,Olsen PLC Item,Books,0,0.0
+P917,Griffin-Murray Item,Toys,9,981.63
+P221,Powers and Sons Gadget,Clothing,4,1641.92
+P230,Perez-Guerrero Item,Clothing,0,0.0
+P676,Simon LLC Gadget,Home,0,0.0
+P607,"Johnson, Stafford and Mendoza Gadget",Toys,15,4553.19
+P844,Chen-Porter Accessory,Electronics,5,311.65
+P199,"Thompson, Campos and Clark Accessory",Home,0,0.0
+P850,Mckinney Ltd Tool,Toys,6,688.84
+P865,Beck Inc Accessory,Books,3,90.51
+P802,"Simpson, Rich and Hendricks Device",Toys,0,0.0
+P892,"Poole, Ritter and Lam Tool",Electronics,0,0.0
+P134,Brooks-Smith Tool,Electronics,6,2479.14
+P197,"Brown, Love and Hawkins Device",Clothing,10,4220.4
+P456,Martin-Robbins Tool,Toys,4,564.12
+P171,King-Scott Gadget,Clothing,0,0.0
+P534,"Hooper, Jones and Young Device",Electronics,0,0.0
+P213,"Baker, Green and Anderson Item",Toys,10,2062.6
+P971,"Arroyo, Ross and Taylor Tool",Books,0,0.0
+P989,Pena-Fitzgerald Item,Toys,0,0.0
+P962,"Miranda, Mosley and Watson Tool",Electronics,4,1530.56
+P659,Peck-Mason Item,Clothing,10,2302.9
+P312,Hughes LLC Device,Clothing,3,887.91
+P964,Nichols-Sims Item,Home,12,2306.52
+P299,"Wilson, Jacobs and Williamson Tool",Books,0,0.0
+P808,Wright-Young Accessory,Books,6,1624.44
+P887,Haney-Henry Tool,Home,0,0.0
+P871,Contreras PLC Gadget,Clothing,9,1195.74
+P379,"Perry, Anderson and Sanchez Device",Books,0,0.0
+P383,Torres-Glover Tool,Electronics,0,0.0
+P738,"Morris, Smith and Griffin Accessory",Clothing,0,0.0
+P753,Burton-Gibson Device,Clothing,9,618.48
+P100,"Mitchell, Schultz and Lopez Accessory",Toys,13,1101.21
+P634,"Walker, Barr and Weeks Tool",Toys,0,0.0
+P112,"Gill, Lee and Pennington Device",Clothing,0,0.0
+P347,Sampson-Perkins Item,Electronics,0,0.0
+P385,"Bishop, Jones and Wright Accessory",Clothing,0,0.0
+P870,Mendoza-Williams Accessory,Electronics,6,1586.94
+P291,Mccormick-Grant Accessory,Clothing,1,269.13
+P603,"Rivera, Sanchez and Malone Accessory",Toys,0,0.0
+P742,"Tucker, Kerr and Chen Accessory",Books,8,1166.72
+P604,Adams-Lambert Accessory,Electronics,10,1052.2
+P846,Wilson PLC Tool,Home,6,2554.07
+P395,Young PLC Accessory,Books,13,712.22
+P490,Thomas PLC Tool,Toys,10,1527.04
+P142,Clark-Mccoy Gadget,Home,0,0.0
+P883,Johnston Ltd Device,Toys,3,100.35
+P272,Figueroa-Hamilton Device,Electronics,17,4297.47
+P579,Anderson PLC Gadget,Electronics,0,0.0
+P121,Garner Group Tool,Home,0,0.0
+P420,"Wolfe, Woods and Murillo Gadget",Toys,7,2269.75
+P591,"Morrow, Lopez and Molina Gadget",Electronics,0,0.0
+P761,Hamilton LLC Accessory,Toys,0,0.0
+P673,"Lopez, Savage and Solomon Item",Books,0,0.0
+P804,"Massey, Wilson and Hall Device",Electronics,0,0.0
+P951,Taylor-Andrews Device,Electronics,0,0.0
+P973,Lane-Mann Tool,Books,0,0.0
+P961,Collier-Ford Gadget,Clothing,0,0.0
+P418,"Mcknight, Barton and Boyd Gadget",Electronics,0,0.0
+P596,Dickerson PLC Tool,Home,9,2825.28
+P546,Campbell-Benjamin Item,Books,7,984.13
+P114,Savage and Sons Gadget,Electronics,0,0.0
+P314,Zimmerman-Wright Device,Electronics,0,0.0
+P577,Hendrix and Sons Device,Books,0,0.0
+P547,Woods Group Gadget,Clothing,0,0.0
+P380,Gonzales-Sanchez Tool,Electronics,1,382.11
+P251,Austin-Young Device,Clothing,1,232.69
+P117,Newman Ltd Tool,Clothing,0,0.0
+P862,"Vazquez, Green and Myers Gadget",Books,3,1348.35
+P195,"Davidson, Morrison and Brewer Accessory",Books,0,0.0
+P450,"Reed, Cole and Simmons Accessory",Books,6,1052.89
+P721,"Landry, Huang and Walker Item",Books,0,0.0
+P495,Myers LLC Accessory,Toys,0,0.0
+P484,"Allen, Brown and Lam Accessory",Home,8,2287.06
+P485,"Byrd, Morgan and Mckee Item",Books,7,2231.18
+P514,Shaffer-Allen Tool,Home,1,222.78
+P711,Maynard Inc Accessory,Home,0,0.0
+P250,Lambert-Thomas Gadget,Toys,0,0.0
+P773,Rodriguez Inc Item,Electronics,0,0.0
+P970,Walker PLC Accessory,Toys,10,576.3
+P224,Carey Ltd Device,Clothing,0,0.0
+P997,"Ross, Sullivan and Clark Gadget",Home,6,1923.9
+P743,Norman PLC Item,Toys,6,647.22
+P164,"Flores, Macias and Wright Item",Books,6,2102.88
+P557,Jackson-Martin Tool,Books,0,0.0
+P855,Simpson Inc Accessory,Clothing,1,147.89
+P440,Kramer Group Accessory,Clothing,2,813.44
+P384,Jefferson-Huber Item,Toys,2,553.62
+P214,Gutierrez-Johnson Device,Books,10,2797.1
+P439,"Bender, Rose and Lopez Gadget",Electronics,0,0.0
+P774,"Jones, Craig and Moore Tool",Clothing,0,0.0
+P762,"Morris, Young and Caldwell Tool",Home,8,182.16
+P529,"Jackson, Mitchell and Snyder Item",Toys,6,497.34
+P362,"Wood, Mayo and Ayala Accessory",Electronics,4,1933.56
+P298,Mack-Jones Item,Home,0,0.0
+P554,"Ford, Brooks and Simmons Gadget",Electronics,0,0.0
+P866,Frederick-Yang Gadget,Clothing,0,0.0
+P816,"Martin, Hunter and Shaffer Item",Clothing,6,1200.42
+P149,Dixon Group Device,Home,8,1681.76
+P749,Riddle-Carter Tool,Home,0,0.0
+P948,"Castro, Howard and Evans Accessory",Clothing,0,0.0
+P349,Watson Group Item,Books,0,0.0
+P451,"Butler, Flowers and Williams Tool",Home,0,0.0
+P835,Smith-Martinez Tool,Toys,0,0.0
+P481,"Becker, Bell and Rivera Gadget",Electronics,6,1461.6
+P528,Clay-Ortiz Item,Home,0,0.0
+P258,Obrien-Morales Gadget,Books,0,0.0
+P587,"Hall, Mosley and Horton Gadget",Books,6,277.98
+P138,Mills Inc Gadget,Clothing,0,0.0
+P786,"Thomas, Soto and Charles Item",Clothing,10,4625.4
+P633,Mcfarland Ltd Tool,Clothing,0,0.0
+P209,Gomez and Sons Tool,Home,0,0.0
+P457,"Forbes, Aguilar and Wright Device",Electronics,6,900.42
+P990,Mendoza and Sons Gadget,Toys,0,0.0
+P619,Munoz and Sons Accessory,Books,3,145.32
+P115,Lee-Rodriguez Item,Home,0,0.0
+P252,Robinson-Bass Item,Toys,9,2474.82
+P857,Nelson-Cochran Accessory,Books,0,0.0
+P296,"Bright, Jacobs and Eaton Accessory",Books,2,614.28
+P685,Hall and Sons Accessory,Toys,8,3550.88
+P111,Hall-Guzman Tool,Toys,17,5813.23
+P125,Owen LLC Accessory,Toys,2,368.78
+P627,"Charles, Robertson and Burke Accessory",Clothing,8,2301.68
+P918,"Preston, Smith and Hughes Accessory",Home,10,1654.8
+P905,Jones-Mahoney Gadget,Electronics,0,0.0
+P455,Sanchez and Sons Item,Books,0,0.0
+P797,Rangel LLC Item,Home,0,0.0
+P584,Ibarra-Thompson Accessory,Books,8,2893.84
+P348,Delacruz-Wong Item,Clothing,0,0.0
+P938,"Howard, Zamora and Johnson Gadget",Books,0,0.0
+P833,"Gaines, Herrera and Bailey Item",Electronics,5,1950.35
+P301,Hicks-Beltran Gadget,Books,9,3615.3
+P775,"Newman, Barnes and Simmons Item",Books,0,0.0
+P174,Oneill-Chapman Gadget,Clothing,0,0.0
+P244,Coleman and Sons Tool,Clothing,5,52.25
+P922,Perez-Davis Accessory,Home,12,4560.6
+P756,Bradley and Sons Item,Clothing,1,426.19
+P452,"Estrada, Martinez and Hudson Item",Electronics,2,464.38
+P246,Hopkins Group Item,Books,9,1633.95
+P416,"Martin, Mclaughlin and Malone Gadget",Electronics,4,546.4
+P895,Welch-Castillo Gadget,Home,0,0.0
+P492,Peck Inc Gadget,Electronics,0,0.0
+P737,Thomas Ltd Accessory,Books,5,1694.3
+P409,"Rivas, Pierce and Moon Gadget",Toys,13,2139.16
+P285,Smith-Hayes Tool,Clothing,2,340.66
+P297,Lee-Rivera Gadget,Books,0,0.0
+P126,Mooney-Garcia Gadget,Electronics,0,0.0
+P208,Yu-Rangel Tool,Electronics,0,0.0
+P836,Turner-Thomas Accessory,Electronics,9,1774.17
+P925,Tucker-Norris Gadget,Electronics,0,0.0
+P707,Watson-Long Gadget,Clothing,0,0.0
+P975,Allen-Robbins Item,Home,0,0.0
+P972,"Chambers, Le and Hale Item",Books,11,2980.53
+P475,"Rojas, Osborne and Welch Tool",Toys,0,0.0
+P447,Wilkerson-Swanson Device,Clothing,0,0.0
+P856,"Phillips, Peterson and Peterson Device",Home,0,0.0
+P688,"Johnson, Moore and Russo Tool",Electronics,1,86.75
+P909,Weber-Herman Accessory,Toys,4,796.54
+P543,"Wilson, Berry and Carr Accessory",Books,0,0.0
+P982,Bishop-Hill Tool,Books,6,931.44
+P453,Berg-Osborne Device,Home,0,0.0
+P704,Colon-Stone Item,Clothing,0,0.0
+P823,Wells PLC Gadget,Books,0,0.0
+P320,Kirby-Butler Item,Home,2,642.84
+P551,"Parker, Valdez and Hensley Accessory",Books,0,0.0
+P580,Livingston-Greene Gadget,Clothing,0,0.0
+P229,Meyer-Taylor Gadget,Toys,0,0.0
+P466,Myers-Warren Tool,Home,0,0.0
+P684,"Reed, Logan and Mcmahon Item",Electronics,0,0.0
+P205,"Gibson, Klein and Haley Tool",Home,0,0.0
+P503,Ramos-Nguyen Item,Electronics,1,262.86
+P576,Scott PLC Gadget,Books,9,4355.28
+P558,Adams Inc Gadget,Books,3,743.79
+P526,Sullivan-Little Item,Toys,0,0.0
+P476,Kelly and Sons Tool,Home,1,364.72
+P818,Baker Group Gadget,Toys,0,0.0
+P793,"Thomas, Hopkins and Molina Item",Electronics,0,0.0
+P181,Byrd Group Gadget,Toys,1,72.92
+P202,Morrison Ltd Tool,Electronics,9,3303.21
+P746,"Wang, Bryant and Banks Gadget",Electronics,8,3598.32
+P595,Joyce Inc Tool,Books,0,0.0
+P723,"Best, Lee and Berry Tool",Electronics,11,3382.5
+P886,"Randolph, Ortiz and Campos Accessory",Clothing,6,2144.16
+P328,"Young, Gallagher and Brown Accessory",Electronics,1,458.68
+P864,Johnson-Farley Tool,Toys,6,1421.16
+P683,"Vargas, Martin and Carroll Item",Toys,6,525.3
+P834,"Terrell, Haynes and Wood Gadget",Electronics,0,0.0
+P824,Savage-Wright Device,Toys,0,0.0
+P405,"Martinez, Kim and Pham Accessory",Home,2,883.62
+P141,"Williams, Tyler and Floyd Item",Books,2,617.88
+P610,Higgins LLC Gadget,Electronics,0,0.0
+P234,"Johnson, Osborn and Moon Item",Home,7,2142.33
+P399,George Inc Tool,Electronics,0,0.0
+P914,"Evans, Jackson and Spencer Item",Books,2,136.9
+P796,"Snyder, Peterson and Gardner Device",Electronics,5,2311.7
+P907,"Ramirez, Ford and Carr Gadget",Clothing,9,4020.75
+P425,Wolfe-Richmond Gadget,Clothing,0,0.0
+P101,"Gray, Boyle and Duran Gadget",Electronics,0,0.0
+P879,"Garza, Cline and Chavez Item",Toys,0,0.0
+P376,Lee-Ponce Item,Electronics,7,2307.9
+P745,Brown-Morales Device,Electronics,0,0.0
+P988,Flores-Watkins Gadget,Books,10,1409.3
+P537,Rice LLC Tool,Home,8,2907.04
+P139,Flowers Group Device,Electronics,0,0.0
+P920,"Cochran, Rivera and Kennedy Item",Home,14,2377.92
+P172,Castro Ltd Accessory,Toys,1,47.38
+P260,Brown-Yates Device,Toys,2,763.12
+P906,Brock and Sons Gadget,Books,0,0.0
+P206,Smith-Hill Accessory,Home,0,0.0
+P262,Wang PLC Accessory,Clothing,0,0.0
+P428,"Torres, Stout and Lee Tool",Books,7,2000.74
+P355,Hill Inc Accessory,Electronics,0,0.0
+P264,"Gonzalez, White and George Gadget",Toys,19,5067.58
+P549,Christian-Brown Device,Electronics,0,0.0
+P946,Buckley-Wang Accessory,Home,0,0.0
+P220,Turner PLC Accessory,Clothing,0,0.0
+P378,Gallegos-Richard Accessory,Clothing,1,395.54
+P192,Washington LLC Item,Home,0,0.0
+P810,Lamb-Lambert Accessory,Toys,3,758.22
+P689,Medina Group Device,Home,0,0.0
+P178,Walton and Sons Device,Electronics,5,1822.05
+P582,Hammond-Martinez Tool,Clothing,0,0.0
+P801,"Dawson, Dominguez and Greer Tool",Toys,3,285.0
+P381,Duke Group Accessory,Toys,0,0.0
+P550,Lee Group Item,Home,0,0.0
+P325,Hancock-Clark Tool,Home,16,2253.86
+P926,Gordon Group Device,Home,1,447.23
+P858,"Sullivan, Cox and Jordan Accessory",Home,0,0.0
+P373,Armstrong and Sons Gadget,Clothing,0,0.0
+P500,Beltran LLC Accessory,Books,0,0.0
+P157,Lam-James Item,Home,0,0.0
+P269,"Gill, Taylor and Smith Accessory",Home,8,1650.08
+P987,"Singh, Mcclure and Murray Accessory",Home,10,4452.1
+P560,Avery and Sons Gadget,Books,0,0.0
+P521,"Flores, Collins and Adams Device",Home,0,0.0
+P693,Johnson Inc Gadget,Clothing,7,121.8
+P815,White-Waller Tool,Home,0,0.0
+P509,"Landry, Sullivan and Schmitt Accessory",Home,8,981.04
+P741,"Dennis, Harper and Campbell Tool",Books,3,215.1
+P740,Wall-Mercer Accessory,Toys,8,2341.04
+P132,Harris PLC Device,Clothing,0,0.0
+P249,Mullen Group Gadget,Clothing,14,791.64
+P736,Bailey-Wall Tool,Home,8,219.2
+P945,"Murray, Oconnell and Mullins Gadget",Books,0,0.0
+P910,Gray Group Gadget,Home,0,0.0
+P408,"Rivera, Lin and Simmons Device",Electronics,0,0.0
+P430,Mathews-Miller Device,Books,3,264.03
+P715,Welch-Ortiz Device,Books,6,827.1
+P324,"Newman, Sexton and Garcia Item",Electronics,0,0.0
+P236,Roman-Green Item,Books,5,1986.5
+P904,Ruiz-Hernandez Tool,Electronics,6,752.92
+P483,English Group Item,Clothing,0,0.0
+P523,Richards-Velazquez Item,Electronics,7,1847.16
+P354,Ruiz-Washington Tool,Clothing,11,4805.35
+P446,Moore PLC Device,Electronics,0,0.0
+P611,"Cooke, Thompson and Holmes Item",Clothing,0,0.0
+P765,"Moore, Dunn and Smith Tool",Clothing,0,0.0
+P679,"Knight, Tucker and Dennis Accessory",Home,0,0.0
+P227,"Peters, Stewart and Grant Tool",Toys,5,709.9
+P506,Mccoy Inc Tool,Home,1,425.07
+P116,Wright-Moreno Tool,Toys,5,1128.7
+P400,Ruiz-Woods Gadget,Clothing,10,4059.6
+P368,Fernandez Inc Gadget,Clothing,0,0.0
+P790,Martinez-Griffin Accessory,Home,0,0.0
+P919,"Mason, Johnson and Williams Device",Books,0,0.0
+P235,"Sloan, Miller and Davis Accessory",Clothing,1,412.1
+P609,Johns Inc Item,Clothing,0,0.0
+P791,Brewer Group Item,Toys,4,1362.84
+P873,David-Brady Device,Books,3,1090.53
+P967,"Roth, Barnes and Murphy Item",Books,0,0.0
+P674,Russo-Orr Gadget,Home,7,1551.62
+P666,Davis-Schmidt Accessory,Electronics,0,0.0
+P954,Johnson LLC Gadget,Clothing,0,0.0
+P375,Sparks-Luna Gadget,Books,0,0.0
+P540,"Henderson, Carr and Reynolds Gadget",Electronics,3,939.84
+P792,Price-Sanders Gadget,Clothing,15,2830.04
+P215,Landry Inc Item,Home,0,0.0
+P867,Lin-Cruz Accessory,Electronics,0,0.0
+P798,Martinez-Curtis Accessory,Home,10,557.7
+P942,Adkins and Sons Device,Home,0,0.0
+P311,Reed-Schultz Item,Clothing,14,2494.93
+P992,Greene-Vazquez Item,Home,0,0.0
+P270,Brown-Smith Item,Toys,6,2424.66
+P212,Allen-Gonzalez Tool,Electronics,0,0.0
+P839,Stewart-Jenkins Item,Books,0,0.0
+P849,Scott PLC Accessory,Home,0,0.0
+P353,Newton-Davenport Tool,Toys,5,1663.8
+P342,Salinas-Mclean Accessory,Electronics,0,0.0
+P725,Smith-Evans Device,Clothing,5,1843.2
+P510,"Liu, Carroll and Mccall Accessory",Electronics,0,0.0
+P612,Oliver PLC Gadget,Books,7,830.69
+P261,"Rose, Garrison and Adams Gadget",Electronics,6,1874.82
+P842,Collins-Walker Gadget,Electronics,0,0.0
+P377,Carr-Welch Gadget,Electronics,0,0.0
+P130,Joyce-Molina Item,Clothing,9,1703.07
+P482,"Mckee, Campbell and Hester Gadget",Home,5,520.8
+P300,Watson Group Device,Clothing,9,2201.79
+P760,Young-Harvey Gadget,Home,0,0.0
+P218,"Sutton, Green and Mason Device",Home,10,1514.3
+P891,"Cunningham, Carter and Ruiz Tool",Electronics,10,1020.3
+P407,Williamson Group Device,Home,8,2639.04
+P590,"Rodriguez, Martinez and Goodman Gadget",Electronics,4,145.56
+P423,Bryant and Sons Item,Electronics,0,0.0
+P123,"Allen, Garcia and Zuniga Tool",Toys,0,0.0
+P414,"Harrison, Fisher and Waters Tool",Electronics,0,0.0
+P531,Rodriguez-Jacobs Gadget,Clothing,0,0.0
+P487,Johnson-Martin Gadget,Books,11,2486.84
+P318,Williams Inc Gadget,Electronics,0,0.0
+P513,"Miller, Le and James Device",Books,3,1379.85
+P809,"Hogan, Clark and Liu Gadget",Clothing,2,355.0
+P333,"Ross, Joseph and Moreno Item",Books,0,0.0
+P719,"Abbott, Lopez and Gillespie Accessory",Electronics,0,0.0
+P821,Martinez Group Gadget,Toys,0,0.0
+P908,Vincent and Sons Tool,Electronics,0,0.0
+P840,Williams-Walker Item,Books,0,0.0
+P899,Hunt PLC Item,Books,10,4099.4
+P575,Ferguson-Bryant Device,Toys,4,1588.44
+P219,Price-Owens Accessory,Books,0,0.0
+P722,Hall-Webb Item,Home,0,0.0
+P812,Berry-Nguyen Gadget,Toys,0,0.0
+P781,Lowery-Carey Accessory,Clothing,0,0.0
+P493,Rice-Gonzales Tool,Clothing,5,2434.65
+P894,Blevins Group Item,Books,0,0.0
+P190,Keller-Nguyen Item,Clothing,6,2664.48
+P344,Conway-Hernandez Item,Clothing,0,0.0
+P995,Baker and Sons Gadget,Books,0,0.0
+P727,Cruz Group Device,Electronics,5,1556.75
+P726,Bolton and Sons Device,Electronics,4,573.4
+P569,"Peterson, Frye and Jennings Gadget",Books,0,0.0
+P960,Rojas-Andrews Gadget,Books,0,0.0
+P256,Moss Ltd Accessory,Clothing,2,241.46
+P336,Richards-Price Device,Home,5,1435.65
+P238,"Vance, Cooper and Martin Item",Toys,0,0.0
+P472,Stone-Mooney Item,Books,0,0.0
+P677,Carr-Mason Tool,Home,1,485.73
+P639,"Hester, Salazar and Hernandez Device",Books,0,0.0
+P273,Campbell Inc Accessory,Toys,0,0.0
+P187,"Martinez, Hicks and Robbins Tool",Toys,0,0.0
+P350,Morris-Miller Tool,Clothing,3,1306.32
+P854,"Gould, Roberts and Goodwin Tool",Clothing,5,762.65
+P288,Mcdowell-Dalton Item,Electronics,2,951.08
+P467,Roberts Group Gadget,Electronics,0,0.0
+P876,Walker Inc Tool,Books,5,803.4
+P470,"Lara, Robbins and Huber Tool",Electronics,0,0.0
+P788,Dunn LLC Item,Toys,0,0.0
+P974,"Walker, Jensen and Smith Gadget",Home,0,0.0
+P636,"Martin, Whitney and Mcclain Accessory",Electronics,8,1431.28
+P606,"Burke, Anthony and Adams Accessory",Clothing,0,0.0
+P929,Jacobs PLC Gadget,Books,1,425.56
+P486,Turner-Roach Device,Electronics,9,1861.11
+P881,Berger PLC Gadget,Home,17,1826.71
+P623,Conley Ltd Tool,Toys,0,0.0
+P658,Sanchez Inc Item,Clothing,0,0.0
+P369,Robles LLC Device,Toys,0,0.0
+P498,"Schaefer, Ochoa and Larson Accessory",Home,0,0.0
+P280,Hughes and Sons Gadget,Toys,7,2580.27
+P240,Davis-Murillo Tool,Clothing,1,415.6
+P413,Allen-Davila Gadget,Books,1,30.24
+P940,Lynch and Sons Gadget,Clothing,8,3245.36
+P660,"Massey, Dean and Hicks Gadget",Home,6,2453.34
+P552,Bryant-Atkins Tool,Toys,0,0.0
+P698,"Ford, Chavez and Garcia Tool",Clothing,1,181.11
+P501,Skinner-Spence Gadget,Toys,0,0.0
+P120,"Hawkins, Merritt and Gonzalez Tool",Clothing,0,0.0
+P402,Gross-Michael Tool,Electronics,8,3696.72
+P502,"Moore, Webster and Oconnor Device",Electronics,0,0.0
+P110,"Howard, Sellers and Daniels Accessory",Clothing,0,0.0
+P981,Houston Group Gadget,Clothing,0,0.0
+P999,Yoder Group Device,Clothing,0,0.0
+P807,"Nelson, Hayes and Mccormick Tool",Clothing,0,0.0
+P404,Collier Group Device,Home,1,464.88
+P991,Robertson Group Gadget,Home,19,8316.5
+P705,"Curtis, King and Collins Item",Electronics,5,1432.55
+P323,Murray Inc Accessory,Clothing,3,258.51
+P631,"Riley, Smith and Clark Accessory",Electronics,0,0.0
+P682,Gray-Sellers Accessory,Electronics,0,0.0
+P748,Robles Inc Accessory,Home,5,472.6
+P980,Love-Lopez Item,Home,1,236.37
+P449,"Butler, Gross and Chavez Gadget",Electronics,0,0.0
+P329,Wallace Inc Item,Clothing,0,0.0
+P480,Martin Group Item,Electronics,0,0.0
+P649,Barnes Group Tool,Home,0,0.0
+P151,Stevens Ltd Gadget,Toys,0,0.0
+P819,"Clark, Hunter and Roberts Tool",Home,0,0.0
+P915,"Callahan, Davidson and Nash Item",Electronics,0,0.0
+P247,Lara Inc Item,Books,3,506.16
+P955,Guzman and Sons Tool,Electronics,0,0.0
+P624,"Bautista, Harris and Roberts Tool",Books,0,0.0
+P390,Jones Group Tool,Books,0,0.0
+P465,"Ramos, Bruce and Ramirez Tool",Clothing,2,839.2
+P392,Fuentes Ltd Tool,Electronics,5,963.3
+P957,Henderson Ltd Item,Electronics,0,0.0
+P924,Patrick-Peck Device,Clothing,0,0.0
+P976,"Peterson, Rice and Lopez Device",Clothing,9,3336.87
+P169,"Johnson, Barker and Simmons Gadget",Electronics,4,410.88
+P317,Richards LLC Device,Clothing,0,0.0
+P950,Walton and Sons Tool,Electronics,5,833.4
+P751,Day-Giles Tool,Toys,9,3977.37
+P794,"Mckenzie, Thomas and Flores Tool",Clothing,13,3042.33
+P279,Griffin-Hill Gadget,Home,5,667.65
+P459,Clark-Guzman Item,Home,0,0.0
+P787,Orozco Ltd Gadget,Home,0,0.0
+P129,"Mason, Paul and Williams Gadget",Home,6,1366.14
+P863,Kirk LLC Accessory,Toys,7,145.25
+P461,"Lee, Patel and Blake Tool",Books,0,0.0
+P163,"Castro, Fisher and Carlson Device",Home,0,0.0
+P827,Sanchez-Bryant Item,Electronics,2,486.26
+P678,Garcia-Garcia Device,Toys,6,2883.24
+P403,Gardner-Bennett Gadget,Books,10,1374.4
+P939,Murray Group Accessory,Clothing,10,524.2
+P630,Mendoza-Lang Device,Home,0,0.0
+P800,"Bruce, Brooks and Castillo Accessory",Clothing,0,0.0
+P308,"Martinez, Craig and Caldwell Device",Toys,9,1017.9
+P327,"Goodwin, Armstrong and Cunningham Accessory",Toys,0,0.0
+P438,"Ingram, Mendoza and Wiley Gadget",Home,0,0.0
+P345,"Payne, Levine and Bell Tool",Books,4,68.72
+P207,Brown Inc Accessory,Toys,5,1252.2
+P161,Jackson LLC Gadget,Toys,0,0.0
+P896,"Duncan, Valenzuela and Walsh Device",Toys,0,0.0
+P147,"Garrett, Scott and Archer Accessory",Electronics,1,484.64
+P597,Haas LLC Device,Toys,6,1874.16
+P958,"Williamson, Wilson and Allen Accessory",Home,2,295.18
+P226,"Wheeler, Wells and Benitez Device",Books,0,0.0
+P257,"Ruiz, Brown and Morgan Accessory",Electronics,0,0.0
+P702,"Lee, Navarro and Stewart Device",Electronics,16,6360.56
+P952,Martinez-Smith Gadget,Clothing,0,0.0
+P668,Allen LLC Item,Electronics,0,0.0
+P242,Russo LLC Item,Toys,3,1098.9
+P460,Meadows-Savage Device,Home,2,49.6
+P935,"Brewer, Estrada and Booth Gadget",Toys,0,0.0
+P243,Sparks and Sons Item,Electronics,0,0.0
+P561,Carpenter-Collins Item,Home,0,0.0
+P339,"Munoz, Keller and Potts Tool",Electronics,0,0.0
+P136,Graham Group Tool,Clothing,3,492.39
+P869,"Baker, Kim and Aguirre Gadget",Electronics,0,0.0
+P170,"Moon, Clark and Murray Accessory",Clothing,0,0.0
+P343,Grant Ltd Item,Home,5,516.9
+P295,Lee-Marks Item,Electronics,0,0.0
+P517,"Pearson, Banks and Mitchell Tool",Electronics,0,0.0
+P700,Scott Group Gadget,Books,0,0.0
+P387,"Robinson, Smith and Clark Tool",Electronics,0,0.0
+P568,"Jones, Pittman and Bruce Item",Electronics,0,0.0
+P532,"Martinez, Le and Fox Accessory",Books,0,0.0
+P912,Hill-Haynes Gadget,Books,0,0.0
+P386,Kelley Group Gadget,Electronics,0,0.0
+P897,Pope-Gay Device,Books,0,0.0
+P977,"Walker, Cantu and Nichols Tool",Home,4,214.12
+P167,Cardenas-Haas Tool,Books,0,0.0
+P730,"Nguyen, Weber and Meyer Gadget",Clothing,0,0.0
+P716,"Villegas, Rosales and Shannon Gadget",Toys,0,0.0
+P734,"Watson, Turner and Gonzalez Accessory",Electronics,0,0.0
+P831,Griffin Ltd Tool,Books,7,2855.44
+P681,"Franco, Hansen and Allen Tool",Electronics,0,0.0
+P516,Dudley and Sons Item,Books,1,100.08
+P845,"Williams, Sharp and Palmer Accessory",Clothing,0,0.0
+P313,Willis Group Tool,Clothing,0,0.0
+P351,Lin-Salinas Tool,Home,1,392.9
+P901,"Miller, Williams and Ramos Device",Electronics,1,471.43
+P104,"Klein, Lambert and Swanson Tool",Toys,0,0.0
+P267,Davis LLC Tool,Home,7,881.02
+P286,Mcclure-Baird Item,Electronics,0,0.0
+P200,"Scott, Valencia and Flores Gadget",Books,0,0.0
+P599,Carrillo-Baxter Item,Toys,0,0.0
+P359,"Ferguson, Walters and Beck Accessory",Home,5,202.35
+P360,Gilbert-Green Tool,Books,0,0.0
+P357,Alexander and Sons Accessory,Electronics,10,431.9
+P979,Terry-Gray Gadget,Toys,0,0.0
+P654,Brooks and Sons Accessory,Clothing,7,2455.18
+P648,King-Fox Item,Electronics,0,0.0
+P588,"Perez, Ayers and Campbell Gadget",Home,0,0.0
+P268,Wilson Ltd Accessory,Electronics,0,0.0
+P372,Michael and Sons Tool,Clothing,0,0.0
+P744,Chapman-Brown Gadget,Books,2,993.84
+P670,Hayes PLC Item,Home,0,0.0
+P941,Morgan-Castro Device,Clothing,10,4799.4
+P106,Johnson-Daniels Gadget,Clothing,9,1123.47
+P411,Cantrell Group Item,Books,0,0.0
+P191,Rich PLC Tool,Home,1,195.07
+P602,Brandt-Jackson Accessory,Books,3,804.78
+P419,Conway-Russell Gadget,Toys,0,0.0
+P625,Huff Inc Gadget,Books,10,3049.4
+P868,Perez-Duarte Gadget,Toys,0,0.0
+P321,"Villarreal, Patel and Martin Gadget",Toys,9,287.1
+P983,Tanner LLC Tool,Toys,0,0.0
+P127,Bennett PLC Device,Books,0,0.0
+P784,"Nicholson, Cook and Horton Device",Home,0,0.0
+P182,Davidson-Walters Gadget,Toys,0,0.0
+P241,Porter and Sons Tool,Clothing,0,0.0
+P830,Adams Group Accessory,Books,0,0.0
+P598,Robinson-Singh Gadget,Toys,7,2182.04
+P233,Harris and Sons Item,Books,13,2692.35
+P820,Hunt-Oconnor Item,Electronics,0,0.0
+P769,"Jones, Vasquez and Martin Gadget",Electronics,0,0.0
+P538,Washington PLC Gadget,Toys,8,3970.88
+P488,"Lewis, Wolf and Adams Item",Home,9,1478.97
+P542,Newton-Murray Gadget,Books,0,0.0
+P771,Turner Ltd Device,Toys,0,0.0
+P545,Baker LLC Device,Toys,4,431.92
+P706,Brooks Group Item,Clothing,0,0.0
+P201,"Evans, Thomas and Hodges Accessory",Home,6,308.76
+P371,"Williams, Matthews and Norman Accessory",Home,0,0.0
+P594,Hill LLC Gadget,Books,0,0.0
+P933,Mcdonald-Jackson Gadget,Toys,0,0.0
+P732,Curtis Group Tool,Clothing,5,1368.85
+P166,Nolan-Burns Accessory,Home,0,0.0
+P661,Jones Group Item,Books,10,3793.6
+P432,Cole-Wilson Gadget,Home,0,0.0
+P889,Turner Inc Gadget,Toys,0,0.0
+P539,"Sparks, Peters and Madden Accessory",Home,0,0.0
+P709,"Ellis, Johnson and Buchanan Item",Toys,0,0.0
+P782,"Hamilton, Horne and Mooney Device",Books,0,0.0
+P949,Wood Ltd Gadget,Books,0,0.0
+P826,"Cruz, Jordan and Bradshaw Item",Home,0,0.0
+P326,Bryant-Reed Item,Home,9,3738.69
+P124,Pennington Inc Accessory,Electronics,0,0.0
+P276,"Tucker, Alexander and Pugh Item",Toys,0,0.0
+P712,Valentine-Flores Gadget,Electronics,0,0.0
+P944,"Davis, Miles and Sullivan Device",Electronics,0,0.0
+P211,"Miles, Rivas and Johnson Accessory",Home,0,0.0
+P637,"Rice, Joseph and Ayers Device",Clothing,0,0.0
+P422,Mann-Irwin Device,Home,0,0.0
+P613,Cook Inc Device,Clothing,0,0.0
+P592,Campbell Ltd Tool,Clothing,0,0.0
+P632,"Dyer, Cox and Howard Item",Home,9,2008.53
+P968,"Dillon, Reynolds and Walker Tool",Toys,0,0.0
+P776,Barker PLC Tool,Toys,0,0.0
+P735,"Scott, Lee and Holt Gadget",Clothing,0,0.0
+P445,"Jones, Andrews and Garcia Tool",Home,9,2147.13
+P629,"Mcdonald, Glover and Ferrell Item",Home,4,1955.88
+P885,Craig-Morales Device,Books,0,0.0
+P697,"White, Gardner and Glover Device",Books,0,0.0
+P795,"Smith, Burton and Pittman Device",Toys,0,0.0
+P785,Mccarthy and Sons Gadget,Electronics,9,173.7
+P165,Warner Ltd Accessory,Electronics,0,0.0
+P454,Lopez-Wagner Item,Books,0,0.0
+P406,Young-Stokes Accessory,Home,0,0.0
+P397,Hodge Ltd Tool,Books,0,0.0
+P436,Ingram-White Device,Toys,0,0.0
+P655,"Rivera, Martinez and Duran Accessory",Electronics,0,0.0
+P642,"Stanley, Wilson and Diaz Gadget",Electronics,0,0.0
+P913,Pearson-Cardenas Device,Clothing,0,0.0
+P717,Hurley-Lopez Tool,Books,0,0.0
+P621,Green LLC Tool,Clothing,0,0.0
+P755,Warren Ltd Tool,Electronics,0,0.0
+P837,Carter PLC Accessory,Books,0,0.0
+P274,Vincent-Baker Item,Toys,0,0.0
+P589,Estrada-Jensen Accessory,Toys,4,1343.32
+P699,Gonzales-White Tool,Toys,1,423.73
+P703,Kirby and Sons Item,Home,0,0.0
+P877,"Malone, Harrison and Thornton Gadget",Home,0,0.0
+P618,Macdonald-Perkins Gadget,Books,3,417.63
+P401,Johnson-Martinez Accessory,Home,0,0.0
+P512,Brown PLC Accessory,Clothing,0,0.0
+P363,Castillo Ltd Gadget,Clothing,0,0.0
+P574,"Adams, Johnson and Hurley Gadget",Electronics,0,0.0
+P282,Ford LLC Device,Home,0,0.0
+P382,Hernandez-Cantrell Tool,Electronics,0,0.0
+P739,"Jones, White and Zamora Gadget",Clothing,0,0.0
+P239,"Fowler, Arnold and Hall Tool",Home,2,381.94
+P533,Flores PLC Tool,Home,0,0.0
+P622,Gutierrez Inc Gadget,Home,0,0.0
+P559,"Bray, Smith and Rodriguez Gadget",Electronics,0,0.0
