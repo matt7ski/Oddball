@@ -1,0 +1,11 @@
+agent_id,full_name,contact_center_id,hire_date,category_id
+AGT001,Sarah Johnson,CC001,2024-01-15,TECH
+AGT002,Michael Chen,CC001,2024-03-01,TECH
+AGT003,David Williams,CC003,2024-02-15,CLMS
+AGT004,Maria Garcia,CC002,2024-04-01,BENE
+AGT005,James Wilson,CC003,2024-01-20,TECH 
+AGT006,Emily Brown,CC003,2024-05-01,ELIG
+AGT007,Robert Taylor,CC001,2024-03-15,PROV
+AGT008,Lisa Anderson,CC002,2024-02-01,SCHD
+AGT009,John Martinez,CC003,2024-04-15,GENQ
+AGT010,Karen Lee,CC001,2024-06-01,DOCS
