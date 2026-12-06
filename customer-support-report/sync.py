@@ -62,11 +62,6 @@ def apply_delta(df: pd.DataFrame, delta_path: Path, pk: str) -> pd.DataFrame:
 
 
 def clean_interactions(interactions: pd.DataFrame) -> pd.DataFrame:
-    for col in TIMESTAMP_COLS:
-        if col in interactions.columns:
-            dt_utc = pd.to_datetime(interactions[col], utc=True, errors="coerce")
-            interactions[col] = dt_utc.dt.tz_convert("America/New_York")
-
     for col in ["channel", "category_id", "agent_id", "contact_center_id"]:
         if col in interactions.columns:
             interactions[col] = interactions[col].astype(str).str.strip()
